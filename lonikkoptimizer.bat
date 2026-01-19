@@ -5,7 +5,7 @@ color 0A
 
 net session >nul 2>&1
 if %errorLevel% neq 0 (
-    echo [!] ADMIN ALBO WYPIERDALAJ
+    echo [!] Use as admin!
     pause
     exit
 )
@@ -32,7 +32,7 @@ echo [8] AUTO OPTIMIZE (ALL)
 echo [0] Exit
 echo ======================================================
 echo.
-set /p c=WYBIERAJ (0-8): 
+set /p c=Choose (0-8): 
 
 if "%c%"=="1" goto power
 if "%c%"=="2" goto reg
@@ -116,3 +116,4 @@ echo.
 echo [+] GOTOWE
 pause
 goto menu
+
